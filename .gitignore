@@ -1,0 +1,22 @@
+# Môi trường ảo Python (Virtual Environments)
+.venv/
+venv/
+env/
+ENV/
+
+# Thư mục cấu hình của IDE PyCharm
+.idea/
+
+# Các file cache của Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Các file môi trường (nếu sau này bạn dùng file .env để lưu mật khẩu, API key)
+.env
+
+# Các file hệ điều hành
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
